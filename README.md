@@ -6,31 +6,15 @@
 
 [CV (PDF)](https://github.com/hasancelalaydin/hasancelalaydin/blob/main/Hasan-Celal-Aydin-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/hasan-celal-aydin/) · [hasancelalaydinn05@gmail.com](mailto:hasancelalaydinn05@gmail.com) · İstanbul
 
-## Öne çıkan projeler
+## Projeler
 
-### [MYcar](https://github.com/hasancelalaydin/MYcar) · Bitirme projesi
-Araç belgelerini, bakım ve yakıt kayıtlarını tek yerde toplayan iOS/Android/web uygulaması. Cihaz üzerinde çalışan Naive Bayes modeli, serbest metinden arıza türünü %96 doğrulukla tahmin ediyor.
+<a href="https://github.com/hasancelalaydin/MYcar"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/hasancelalaydin/hasancelalaydin/main/assets/mycar-mobil.png"><img src="https://raw.githubusercontent.com/hasancelalaydin/hasancelalaydin/main/assets/mycar.png" width="824" alt="MYcar, bitirme projesi: araç belgelerini, bakım ve yakıt kayıtlarını toplayan mobil uygulama. Arıza türünü %96 doğrulukla tahmin ediyor. TypeScript, React Native, Expo, Jest."></picture></a>
 
-`TypeScript` `React Native` `Expo` `Jest`
+<a href="https://github.com/hasancelalaydin/CiftVardiya"><img src="https://raw.githubusercontent.com/hasancelalaydin/hasancelalaydin/main/assets/cift-vardiya.png" width="408" alt="Çift Vardiya, kişisel proje: tamamen koddan üretilen açık dünya 3D kurye oyunu. C#, Unity 6."></a> &nbsp;<a href="https://adasarcatering.com"><img src="https://raw.githubusercontent.com/hasancelalaydin/hasancelalaydin/main/assets/adasar.png" width="408" alt="Adasar Catering, freelance: yönetim panelinden güncellenen kurumsal site. Node.js, Express, JavaScript."></a>
 
-<a href="https://github.com/hasancelalaydin/MYcar"><img src="https://raw.githubusercontent.com/hasancelalaydin/MYcar/main/docs/showcase-1.png" alt="MYcar ekran görüntüleri" width="100%"></a>
+<a href="https://rahmanasil.pages.dev"><img src="https://raw.githubusercontent.com/hasancelalaydin/hasancelalaydin/main/assets/rahman-asil.png" width="408" alt="Rahman Asil Kuaför, freelance: online randevu sistemi ve yönetim paneli. JavaScript, Cloudflare Workers, D1."></a> &nbsp;<a href="https://aydinkurs.pages.dev"><img src="https://raw.githubusercontent.com/hasancelalaydin/hasancelalaydin/main/assets/aydin.png" width="408" alt="Aydın Eğitim Kurumları, freelance: tek kod tabanından iki tanıtım ve ön kayıt sitesi. React, Vite, Tailwind CSS."></a>
 
-### [Çift Vardiya](https://github.com/hasancelalaydin/CiftVardiya) · Kişisel proje
-Şehri, araçları ve sesleri hazır asset kullanmadan koddan üretilen açık dünya 3D kurye oyunu. A* ile rota hesaplayan GPS, trafik ve polis yapay zekası içeriyor.
-
-`C#` `Unity 6 (URP)`
-
-### [Adasar Catering](https://github.com/hasancelalaydin/adasar-catering-site) · Freelance
-Menü, fiyat ve görsellerin yönetim panelinden güncellendiği kurumsal web sitesi. Canlı site: [adasarcatering.com](https://adasarcatering.com)
-
-`Node.js` `Express` `JavaScript` `HTML/CSS`
-
-### Yayındaki diğer işler · Freelance
-
-| Proje | Ne yapıyor | Teknolojiler |
-| :--- | :--- | :--- |
-| [Rahman Asil Kuaför](https://rahmanasil.pages.dev) | Online randevu sistemi ve yönetim paneli | JavaScript, Cloudflare Workers, D1 (SQL), Web Push |
-| [Aydın Kurs](https://aydinkurs.pages.dev) ve [Orman Anaokulu](https://aydinanaokulu.pages.dev) | Tek kod tabanından iki tanıtım ve ön kayıt sitesi | React, Vite, Tailwind CSS |
+Ayrıca: [Orman Anaokulu sitesi](https://aydinanaokulu.pages.dev) · [Adasar Catering kaynak kodu](https://github.com/hasancelalaydin/adasar-catering-site)
 
 ### Ders projeleri
 - [Restoran Sipariş ve Teslimat Sistemi](https://github.com/hasancelalaydin/tasarim-kaliplari-restoran-siparis): tasarım kalıplarıyla yazılmış Python konsol uygulaması
