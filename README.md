@@ -4,7 +4,7 @@
 
 İstanbul Nişantaşı Üniversitesi'nde son sınıf öğrencisiyim. Freelance olarak işletmelere web projeleri geliştiriyorum; bunun yanında mobil uygulama, yapay zeka ve oyun projeleri üzerinde çalışıyorum.
 
-[LinkedIn](https://www.linkedin.com/in/hasan-celal-aydin/) · [hasancelalaydinn05@gmail.com](mailto:hasancelalaydinn05@gmail.com) · İstanbul
+[CV (PDF)](https://github.com/hasancelalaydin/hasancelalaydin/blob/main/Hasan-Celal-Aydin-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/hasan-celal-aydin/) · [hasancelalaydinn05@gmail.com](mailto:hasancelalaydinn05@gmail.com) · İstanbul
 
 ## Öne çıkan projeler
 
