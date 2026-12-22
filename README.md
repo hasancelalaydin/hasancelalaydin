@@ -1,32 +1,47 @@
-<div align="center">
-  <h1>Merhaba, Ben Hasan Celal Aydın </h1>
-  <p><strong>Bilgisayar Mühendisliği Son Sınıf Öğrencisi & Full-Stack Geliştirici</strong></p>
+# Merhaba, ben Hasan Celal Aydın
 
-  <p><a href="https://www.linkedin.com/in/hasan-celal-aydin/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-     <a href="mailto:hasancelalaydinn05@gmail.com"><img src="https://img.shields.io/badge/E--Posta-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  </p>
-</div>
+**Bilgisayar Mühendisliği Öğrencisi | Yazılım Geliştirici**
 
----
+İstanbul Nişantaşı Üniversitesi'nde son sınıf öğrencisiyim. Freelance olarak işletmelere web projeleri geliştiriyorum; bunun yanında mobil uygulama, yapay zeka ve oyun projeleri üzerinde çalışıyorum.
 
-### 🚀 Hakkımda
-- 🎓 **Bilgisayar Mühendisliği** son sınıf öğrencisiyim.
-- 💻 **Full-Stack Web Geliştirme**, **Mobil Uygulama Geliştirme**, **Veritabani Mimarisi** ve **Yazılım Mühendisliği** alanlarına odaklanıyorum.
-- 🛠️ Güçlü backend mimarileri, ilişkisel veritabanı tasarımları ve modern kullanıcı arayüzleri geliştiriyorum.
-- 🎯 Gerçek dünya senaryolarına yönelik yazılımlar üretiyor, staj ve kariyer fırsatları arıyorum.
+[LinkedIn](https://www.linkedin.com/in/hasan-celal-aydin/) · [hasancelalaydinn05@gmail.com](mailto:hasancelalaydinn05@gmail.com) · İstanbul
 
----
+## Öne çıkan projeler
 
-### 🛠️ Teknik Beceriler
+### [MYcar](https://github.com/hasancelalaydin/MYcar) · Bitirme projesi
+Araç belgelerini, bakım ve yakıt kayıtlarını tek yerde toplayan iOS/Android/web uygulaması. Cihaz üzerinde çalışan Naive Bayes modeli, serbest metinden arıza türünü %96 doğrulukla tahmin ediyor.
 
-| Kategori | Teknolojiler & Beceriler |
+`TypeScript` `React Native` `Expo` `Jest`
+
+<a href="https://github.com/hasancelalaydin/MYcar"><img src="https://raw.githubusercontent.com/hasancelalaydin/MYcar/main/docs/showcase-1.png" alt="MYcar ekran görüntüleri" width="100%"></a>
+
+### [Çift Vardiya](https://github.com/hasancelalaydin/CiftVardiya) · Kişisel proje
+Şehri, araçları ve sesleri hazır asset kullanmadan koddan üretilen açık dünya 3D kurye oyunu. A* ile rota hesaplayan GPS, trafik ve polis yapay zekası içeriyor.
+
+`C#` `Unity 6 (URP)`
+
+### [Adasar Catering](https://github.com/hasancelalaydin/adasar-catering-site) · Freelance
+Menü, fiyat ve görsellerin yönetim panelinden güncellendiği kurumsal web sitesi. Canlı site: [adasarcatering.com](https://adasarcatering.com)
+
+`Node.js` `Express` `JavaScript` `HTML/CSS`
+
+### Yayındaki diğer işler · Freelance
+
+| Proje | Ne yapıyor | Teknolojiler |
+| :--- | :--- | :--- |
+| [Rahman Asil Kuaför](https://rahmanasil.pages.dev) | Online randevu sistemi ve yönetim paneli | JavaScript, Cloudflare Workers, D1 (SQL), Web Push |
+| [Aydın Kurs](https://aydinkurs.pages.dev) ve [Orman Anaokulu](https://aydinanaokulu.pages.dev) | Tek kod tabanından iki tanıtım ve ön kayıt sitesi | React, Vite, Tailwind CSS |
+
+### Ders projeleri
+- [Restoran Sipariş ve Teslimat Sistemi](https://github.com/hasancelalaydin/tasarim-kaliplari-restoran-siparis): tasarım kalıplarıyla yazılmış Python konsol uygulaması
+- [CPU Zamanlama Simülatörü](https://github.com/hasancelalaydin/CPU-Scheduling-Simulator): altı zamanlama algoritmasının Python ile karşılaştırması
+
+## Teknik beceriler
+
+| Alan | Teknolojiler |
 | :--- | :--- |
-| **Programlama Dilleri** | C#, Python, JavaScript |
-| **Frontend Geliştirme** | JavaScript, HTML, CSS, Next.js, React |
-| **Backend & Veritabanı** | Node.js, SQL (MySQL), İlişkisel Veritabanı Tasarımı |
-
----
-
-
-### 📬 İletişim
-Projeler, staj imkanları veya iş birliği için yukarıdaki bağlantılardan veya e-posta üzerinden bana ulaşabilirsiniz.
+| **Diller** | C#, Python, JavaScript, TypeScript, HTML, CSS |
+| **Web & Backend** | React, Next.js, Node.js, SQL (MySQL), İlişkisel Veritabanı Tasarımı |
+| **Mobil & Oyun** | React Native, Expo, Unity |
+| **Yapay Zeka / ML** | Naive Bayes, Doğrusal Regresyon, Anomali Tespiti, Karar Ağaçları |
+| **Test & Araçlar** | Jest, Git, GitHub, VS Code |
